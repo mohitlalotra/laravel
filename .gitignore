@@ -22,3 +22,7 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/vendor
+node_modules/
+frontend/node_modules/
+.env
